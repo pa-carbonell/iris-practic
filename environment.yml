@@ -1,0 +1,9 @@
+name: iris-practic
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - scikit-learn=1.9.1
+  - flask
+  - requests
+  - ipykernel
